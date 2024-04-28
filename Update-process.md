@@ -24,13 +24,22 @@ File : pizza-du-moment.jpg
 
 * Commit new content on develop
 
-```
+```git
     git add .
     git commit -m "feat: update pizza of -month-"
     git push
 ```
 
-## Task 04 - Update branch master
+## Task 04 - Update branch main
+
+```git
+  git switch develop
+  git pull
+  git switch main
+  git merge develop
+  git push
+```
+
 
 ## Task 05 - Update S3 and test on S3
 
