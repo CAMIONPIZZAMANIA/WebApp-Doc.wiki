@@ -22,7 +22,7 @@ File : pizza-du-moment.jpg
 
 ## Task 03 - Deliver new content on repo
 
-* Commit new content
+* Commit new content on develop
 
 ```
     git add .
@@ -30,3 +30,12 @@ File : pizza-du-moment.jpg
     git push
 ```
 
+## Task 04 - Update branch master
+
+## Task 05 - Update S3 and test on S3
+
+## Task 06 - Update Cloud front
+
+## Task 07 - Test as End-user
+
+## Task 08 - Inform customer
