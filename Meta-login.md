@@ -3,6 +3,7 @@
 * [Login button generator](https://developers.facebook.com/docs/facebook-login/web/login-button)
 * [Meta app home page](https://developers.facebook.com/apps/900023678814368/use_cases/)
 * [Login template](https://colorlib.com/wp/template/login-form-v3/)
+* [Meta - access token](https://developers.facebook.com/docs/facebook-login/guides/access-tokens/)
 
 * Chat GPT Boostrap sample
 
