@@ -4,6 +4,7 @@
 * [Meta app home page](https://developers.facebook.com/apps/900023678814368/use_cases/)
 * [Login template](https://colorlib.com/wp/template/login-form-v3/)
 * [Meta - access token](https://developers.facebook.com/docs/facebook-login/guides/access-tokens/)
+* [Https requirement for Facebook Login](https://developers.facebook.com/blog/post/2018/06/08/enforce-https-facebook-login/)
 
 * Chat GPT Boostrap sample
 
