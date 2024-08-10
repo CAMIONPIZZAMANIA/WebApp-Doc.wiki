@@ -1,0 +1,2 @@
+*[Install dependencies](https://jestjs.io/docs/getting-started)
+*[Enable types in WebStrom](https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000357324-Get-rid-of-Unresolved-function-method-variable-warning-in-Jest-test-files)
